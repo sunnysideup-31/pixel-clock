@@ -1,0 +1,107 @@
+:root {
+  --scale: 10;
+  --clock-width: calc(31px * var(--scale));
+  --clock-height: calc(23px * var(--scale));
+  --digit-height: calc(5px * var(--scale));
+  --digit-top: calc(12px * var(--scale));
+  --hour1-left: calc(5px * var(--scale));
+  --hour2-left: calc(10px * var(--scale));
+  --minute1-left: calc(17px * var(--scale));
+  --minute2-left: calc(22px * var(--scale));
+  --close-button-size: calc(9px * var(--scale) / 2);
+  --close-button-top: calc(-1px * var(--scale));
+  --close-button-right: calc(3px * var(--scale));
+  --minimize-button-size: calc(9px * var(--scale) / 2);
+  --minimize-button-top: calc(-1px * var(--scale));
+  --minimize-button-right: calc(8px * var(--scale));
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: monospace;
+  background: none;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#clock {
+  position: relative;
+  background-image: url('assets/Clock widget-1.png');
+  background-size: var(--clock-width) var(--clock-height);
+  background-repeat: no-repeat;
+  background-position: center;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  width: var(--clock-width);
+  height: var(--clock-height);
+  app-region: drag;
+  -webkit-app-region: drag;
+}
+
+#clock img {
+  height: var(--digit-height);
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  position: absolute;
+}
+
+#hour1 {
+  top: var(--digit-top);
+  left: var(--hour1-left);
+}
+
+#hour2 {
+  top: var(--digit-top);
+  left: var(--hour2-left);
+}
+
+#minute1 {
+  top: var(--digit-top);
+  left: var(--minute1-left);
+}
+
+#minute2 {
+  top: var(--digit-top);
+  left: var(--minute2-left);
+}
+
+#minimize-button {
+  position: absolute;
+  top: var(--minimize-button-top);
+  right: var(--minimize-button-right);
+  width: var(--minimize-button-size);
+  height: var(--minimize-button-size);
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+#close-button {
+  position: absolute;
+  top: var(--close-button-top);
+  right: var(--close-button-right);
+  width: var(--close-button-size);
+  height: var(--close-button-size);
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+.colon {
+  font-size: 60px;
+  font-weight: bold;
+  margin: 0 10px;
+}
