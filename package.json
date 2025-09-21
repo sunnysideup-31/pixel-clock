@@ -1,7 +1,7 @@
 {
   "name": "desktop-clock",
   "version": "1.0.0",
-  "description": "",
+  "description": "A pixel-art digital clock widget built with Electron. The clock displays the current time using custom pixel art graphics and stays on top of other windows as a desktop widget.",
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -10,7 +10,7 @@
     "make": "electron-forge make"
   },
   "keywords": [],
-  "author": "",
+  "author": "Karen Tang",
   "license": "ISC",
   "devDependencies": {
     "@electron-forge/cli": "^7.9.0",
